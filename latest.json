@@ -1,16 +1,16 @@
 {
-  "versionName": "1.20",
-  "sha256": "691B875F9CE995B2AB6B7C8068C1AD8933EA33317387123685D67C2A3533FE46",
-  "sampleSha256": "9A9955E541AD5CC036BEA1D64D093304F4EB5E33ABAF1830B34D0C0CB38B77F6",
-  "versionCode": 2805,
+  "sha256": "A5C48B52773E0472C1C60D7A80807C140A9090DEFA912047208BFA5030920646",
+  "versionName": "1.21",
   "mirrors": [
-    "https://edgeone.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.20/Exclave-Subscription-1.20-Android7-plus-universal.apk",
-    "https://gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.20/Exclave-Subscription-1.20-Android7-plus-universal.apk",
-    "https://gh.catmak.name/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.20/Exclave-Subscription-1.20-Android7-plus-universal.apk",
-    "https://gh-proxy.org/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.20/Exclave-Subscription-1.20-Android7-plus-universal.apk",
-    "https://hk.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.20/Exclave-Subscription-1.20-Android7-plus-universal.apk",
-    "https://ghfile.geekertao.top/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.20/Exclave-Subscription-1.20-Android7-plus-universal.apk"
+    "https://edgeone.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.21/Exclave-Subscription-1.21-Android7-plus-universal.apk",
+    "https://gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.21/Exclave-Subscription-1.21-Android7-plus-universal.apk",
+    "https://gh.catmak.name/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.21/Exclave-Subscription-1.21-Android7-plus-universal.apk",
+    "https://gh-proxy.org/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.21/Exclave-Subscription-1.21-Android7-plus-universal.apk",
+    "https://hk.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.21/Exclave-Subscription-1.21-Android7-plus-universal.apk",
+    "https://ghfile.geekertao.top/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.21/Exclave-Subscription-1.21-Android7-plus-universal.apk"
   ],
-  "asset": "Exclave-Subscription-1.20-Android7-plus-universal.apk",
-  "size": 213403570
+  "sampleSha256": "594E7B23ECE5BCD7D38746C92102BE677E8CD738C24E2BD0D924535F2D7B0B3D",
+  "asset": "Exclave-Subscription-1.21-Android7-plus-universal.apk",
+  "size": 213403566,
+  "versionCode": 2810
 }
