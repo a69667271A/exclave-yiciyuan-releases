@@ -1,16 +1,16 @@
 {
-  "size": 101554438,
+  "versionName": "1.71",
   "mirrors": [
-    "https://edgeone.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.70/Exclave-Subscription-1.70-Android7-plus-universal.apk",
-    "https://gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.70/Exclave-Subscription-1.70-Android7-plus-universal.apk",
-    "https://gh.catmak.name/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.70/Exclave-Subscription-1.70-Android7-plus-universal.apk",
-    "https://gh-proxy.org/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.70/Exclave-Subscription-1.70-Android7-plus-universal.apk",
-    "https://hk.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.70/Exclave-Subscription-1.70-Android7-plus-universal.apk",
-    "https://ghfile.geekertao.top/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.70/Exclave-Subscription-1.70-Android7-plus-universal.apk"
+    "https://edgeone.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.71/Exclave-Subscription-1.71-Android7-plus-universal.apk",
+    "https://gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.71/Exclave-Subscription-1.71-Android7-plus-universal.apk",
+    "https://gh.catmak.name/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.71/Exclave-Subscription-1.71-Android7-plus-universal.apk",
+    "https://gh-proxy.org/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.71/Exclave-Subscription-1.71-Android7-plus-universal.apk",
+    "https://hk.gh-proxy.com/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.71/Exclave-Subscription-1.71-Android7-plus-universal.apk",
+    "https://ghfile.geekertao.top/https://github.com/a69667271A/exclave-yiciyuan-releases/releases/download/v1.71/Exclave-Subscription-1.71-Android7-plus-universal.apk"
   ],
-  "asset": "Exclave-Subscription-1.70-Android7-plus-universal.apk",
-  "sampleSha256": "72BC3AA3F3C313485902EDF80A49C680CBE74540AD93433B12568FF0A2DE8DB3",
-  "sha256": "A944E05D5DEAB18294B5A9418233C8D4AB63E301A1DDC9451DFFAE509DB40EFA",
-  "versionCode": 3055,
-  "versionName": "1.70"
+  "size": 101552890,
+  "versionCode": 3060,
+  "sha256": "72C974EF22A015472796E150CF2C379B39FEF21607F48A2639FF49972D2B8AB7",
+  "asset": "Exclave-Subscription-1.71-Android7-plus-universal.apk",
+  "sampleSha256": "26631C46147D16D64D39F93A1F940ED7EAD2992E72BEB304DC52BD19D4E38061"
 }
